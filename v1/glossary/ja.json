@@ -1,0 +1,184 @@
+{
+ "api": "Sauna Open Data API",
+ "api_version": "1.0.0",
+ "endpoint": "/v1/glossary/ja.json",
+ "url": "https://divelux.github.io/sauna-api/v1/glossary/ja.json",
+ "documentation": "https://divelux.github.io/sauna-api/",
+ "dataset": {
+  "name": "Sauna Glossary",
+  "version": "1.0",
+  "released": "2026-11-20",
+  "description": "A multilingual glossary of sauna and bathhouse terms with English meanings, transliterations and the bathing tradition each term belongs to. Compiled and checked by hand; not a complete dictionary.",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "\"Sauna Glossary\" by DIVELUX, CC BY 4.0, https://diveluxsaunahat.com/pages/sauna-tools",
+  "source": "https://github.com/divelux/sauna-glossary"
+ },
+ "language": {
+  "code": "ja",
+  "name": "Japanese"
+ },
+ "fields": {
+  "term": "The word as written in its own language and script. Unique together with language.",
+  "language": "English name of the language.",
+  "language_code": "ISO 639-1 code; ISO 639-3 where there is no two-letter code (vro Võro, lkt Lakota, nah Nahuatl).",
+  "transliteration": "Latin-script rendering for terms in Cyrillic, Arabic, Georgian, Japanese or Korean script. Empty for Latin-script terms.",
+  "meaning_en": "Short meaning in plain English, in a bathing context.",
+  "category": "One of place, room, heat source, steam, tool, practice, person, headwear, cooling, expression, food and drink.",
+  "tradition": "The bathing tradition the term belongs to. Where possible it matches name in the Sauna Traditions of the World dataset, so the two can be joined.",
+  "notes": "Usage, variants, literal meaning, caveats. May be empty."
+ },
+ "count": 15,
+ "data": [
+  {
+   "term": "サウナ",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "sauna",
+   "meaning_en": "Sauna",
+   "category": "place",
+   "tradition": "Japanese sauna",
+   "notes": null
+  },
+  {
+   "term": "銭湯",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "sentō",
+   "meaning_en": "Neighborhood public bathhouse",
+   "category": "place",
+   "tradition": "Japanese sento",
+   "notes": null
+  },
+  {
+   "term": "温泉",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "onsen",
+   "meaning_en": "Hot spring, and the baths fed by one",
+   "category": "place",
+   "tradition": "Japanese onsen",
+   "notes": null
+  },
+  {
+   "term": "露天風呂",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "rotenburo",
+   "meaning_en": "Open-air bath",
+   "category": "place",
+   "tradition": "Japanese onsen",
+   "notes": null
+  },
+  {
+   "term": "岩盤浴",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "ganban'yoku",
+   "meaning_en": "Bedrock bathing: lying on stone slabs warmed to about 40 °C",
+   "category": "practice",
+   "tradition": "Japanese sauna",
+   "notes": null
+  },
+  {
+   "term": "水風呂",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "mizuburo",
+   "meaning_en": "Cold-water bath taken after the sauna",
+   "category": "cooling",
+   "tradition": "Japanese sauna",
+   "notes": null
+  },
+  {
+   "term": "外気浴",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "gaikiyoku",
+   "meaning_en": "Resting in the open air after the cold bath",
+   "category": "cooling",
+   "tradition": "Japanese sauna",
+   "notes": null
+  },
+  {
+   "term": "ととのう",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "totonou",
+   "meaning_en": "The settled, relaxed state after repeating sauna, cold bath and rest",
+   "category": "expression",
+   "tradition": "Japanese sauna",
+   "notes": "A sauna slang use of a verb meaning 'to be put in order'."
+  },
+  {
+   "term": "ロウリュ",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "rōryu",
+   "meaning_en": "Pouring water on the hot sauna stones for steam, or that steam",
+   "category": "steam",
+   "tradition": "Japanese sauna",
+   "notes": "From Finnish löyly. Also written ロウリュウ."
+  },
+  {
+   "term": "アウフグース",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "aufugūsu",
+   "meaning_en": "Aufguss: staff fan the steam toward bathers with towels",
+   "category": "practice",
+   "tradition": "Japanese sauna",
+   "notes": "From German Aufguss."
+  },
+  {
+   "term": "熱波師",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "neppashi",
+   "meaning_en": "'Heat-wave master': the person who fans hot air at the bathers",
+   "category": "person",
+   "tradition": "Japanese sauna",
+   "notes": "The Japanese name for an Aufguss performer."
+  },
+  {
+   "term": "サウナー",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "saunā",
+   "meaning_en": "A sauna enthusiast",
+   "category": "person",
+   "tradition": "Japanese sauna",
+   "notes": "A Japanese-made English word, 'saunner'."
+  },
+  {
+   "term": "サ飯",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "sameshi",
+   "meaning_en": "'Sauna meal': the food eaten after a sauna",
+   "category": "food and drink",
+   "tradition": "Japanese sauna",
+   "notes": "Short for サウナ飯."
+  },
+  {
+   "term": "サウナハット",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "sauna hatto",
+   "meaning_en": "Sauna hat",
+   "category": "headwear",
+   "tradition": "Japanese sauna",
+   "notes": "Wool felt or cotton terry."
+  },
+  {
+   "term": "手ぬぐい",
+   "language": "Japanese",
+   "language_code": "ja",
+   "transliteration": "tenugui",
+   "meaning_en": "Thin cotton hand towel",
+   "category": "tool",
+   "tradition": "Japanese sento",
+   "notes": "Often folded on top of the head to keep it out of the bath water."
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "api": "Sauna Open Data API",
+ "api_version": "1.0.0",
+ "endpoint": "/v1/glossary/da.json",
+ "url": "https://divelux.github.io/sauna-api/v1/glossary/da.json",
+ "documentation": "https://divelux.github.io/sauna-api/",
+ "dataset": {
+  "name": "Sauna Glossary",
+  "version": "1.0",
+  "released": "2026-11-20",
+  "description": "A multilingual glossary of sauna and bathhouse terms with English meanings, transliterations and the bathing tradition each term belongs to. Compiled and checked by hand; not a complete dictionary.",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "\"Sauna Glossary\" by DIVELUX, CC BY 4.0, https://diveluxsaunahat.com/pages/sauna-tools",
+  "source": "https://github.com/divelux/sauna-glossary"
+ },
+ "language": {
+  "code": "da",
+  "name": "Danish"
+ },
+ "fields": {
+  "term": "The word as written in its own language and script. Unique together with language.",
+  "language": "English name of the language.",
+  "language_code": "ISO 639-1 code; ISO 639-3 where there is no two-letter code (vro Võro, lkt Lakota, nah Nahuatl).",
+  "transliteration": "Latin-script rendering for terms in Cyrillic, Arabic, Georgian, Japanese or Korean script. Empty for Latin-script terms.",
+  "meaning_en": "Short meaning in plain English, in a bathing context.",
+  "category": "One of place, room, heat source, steam, tool, practice, person, headwear, cooling, expression, food and drink.",
+  "tradition": "The bathing tradition the term belongs to. Where possible it matches name in the Sauna Traditions of the World dataset, so the two can be joined.",
+  "notes": "Usage, variants, literal meaning, caveats. May be empty."
+ },
+ "count": 2,
+ "data": [
+  {
+   "term": "saunagus",
+   "language": "Danish",
+   "language_code": "da",
+   "transliteration": null,
+   "meaning_en": "Session in which water with essential oils is poured on the stones and the hot air is fanned around",
+   "category": "practice",
+   "tradition": "Danish sauna",
+   "notes": "The Danish counterpart of the German Aufguss."
+  },
+  {
+   "term": "gusmester",
+   "language": "Danish",
+   "language_code": "da",
+   "transliteration": null,
+   "meaning_en": "The person who performs a saunagus, waving a towel or a fan",
+   "category": "person",
+   "tradition": "Danish sauna",
+   "notes": null
+  }
+ ]
+}

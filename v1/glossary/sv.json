@@ -1,0 +1,94 @@
+{
+ "api": "Sauna Open Data API",
+ "api_version": "1.0.0",
+ "endpoint": "/v1/glossary/sv.json",
+ "url": "https://divelux.github.io/sauna-api/v1/glossary/sv.json",
+ "documentation": "https://divelux.github.io/sauna-api/",
+ "dataset": {
+  "name": "Sauna Glossary",
+  "version": "1.0",
+  "released": "2026-11-20",
+  "description": "A multilingual glossary of sauna and bathhouse terms with English meanings, transliterations and the bathing tradition each term belongs to. Compiled and checked by hand; not a complete dictionary.",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "\"Sauna Glossary\" by DIVELUX, CC BY 4.0, https://diveluxsaunahat.com/pages/sauna-tools",
+  "source": "https://github.com/divelux/sauna-glossary"
+ },
+ "language": {
+  "code": "sv",
+  "name": "Swedish"
+ },
+ "fields": {
+  "term": "The word as written in its own language and script. Unique together with language.",
+  "language": "English name of the language.",
+  "language_code": "ISO 639-1 code; ISO 639-3 where there is no two-letter code (vro Võro, lkt Lakota, nah Nahuatl).",
+  "transliteration": "Latin-script rendering for terms in Cyrillic, Arabic, Georgian, Japanese or Korean script. Empty for Latin-script terms.",
+  "meaning_en": "Short meaning in plain English, in a bathing context.",
+  "category": "One of place, room, heat source, steam, tool, practice, person, headwear, cooling, expression, food and drink.",
+  "tradition": "The bathing tradition the term belongs to. Where possible it matches name in the Sauna Traditions of the World dataset, so the two can be joined.",
+  "notes": "Usage, variants, literal meaning, caveats. May be empty."
+ },
+ "count": 6,
+ "data": [
+  {
+   "term": "bastu",
+   "language": "Swedish",
+   "language_code": "sv",
+   "transliteration": null,
+   "meaning_en": "Sauna",
+   "category": "place",
+   "tradition": "Swedish bastu",
+   "notes": "Short for badstuga, 'bath cabin'."
+  },
+  {
+   "term": "badstuga",
+   "language": "Swedish",
+   "language_code": "sv",
+   "transliteration": null,
+   "meaning_en": "Bath cabin; the older word that bastu comes from",
+   "category": "place",
+   "tradition": "Swedish bastu",
+   "notes": null
+  },
+  {
+   "term": "bada bastu",
+   "language": "Swedish",
+   "language_code": "sv",
+   "transliteration": null,
+   "meaning_en": "To take a sauna",
+   "category": "practice",
+   "tradition": "Swedish bastu",
+   "notes": "Literally 'to bathe sauna'."
+  },
+  {
+   "term": "bastuaggregat",
+   "language": "Swedish",
+   "language_code": "sv",
+   "transliteration": null,
+   "meaning_en": "Sauna heater",
+   "category": "heat source",
+   "tradition": "Swedish bastu",
+   "notes": null
+  },
+  {
+   "term": "lave",
+   "language": "Swedish",
+   "language_code": "sv",
+   "transliteration": null,
+   "meaning_en": "Wooden bench in a sauna",
+   "category": "room",
+   "tradition": "Swedish bastu",
+   "notes": "Also bastulave, a form now used mostly in Finland-Swedish."
+  },
+  {
+   "term": "kallbadhus",
+   "language": "Swedish",
+   "language_code": "sv",
+   "transliteration": null,
+   "meaning_en": "Open-air bathhouse built by or over the sea or a lake for cold-water bathing",
+   "category": "place",
+   "tradition": "Swedish bastu",
+   "notes": "Many have a sauna."
+  }
+ ]
+}

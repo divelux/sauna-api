@@ -1,0 +1,134 @@
+{
+ "api": "Sauna Open Data API",
+ "api_version": "1.0.0",
+ "endpoint": "/v1/glossary/de.json",
+ "url": "https://divelux.github.io/sauna-api/v1/glossary/de.json",
+ "documentation": "https://divelux.github.io/sauna-api/",
+ "dataset": {
+  "name": "Sauna Glossary",
+  "version": "1.0",
+  "released": "2026-11-20",
+  "description": "A multilingual glossary of sauna and bathhouse terms with English meanings, transliterations and the bathing tradition each term belongs to. Compiled and checked by hand; not a complete dictionary.",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "\"Sauna Glossary\" by DIVELUX, CC BY 4.0, https://diveluxsaunahat.com/pages/sauna-tools",
+  "source": "https://github.com/divelux/sauna-glossary"
+ },
+ "language": {
+  "code": "de",
+  "name": "German"
+ },
+ "fields": {
+  "term": "The word as written in its own language and script. Unique together with language.",
+  "language": "English name of the language.",
+  "language_code": "ISO 639-1 code; ISO 639-3 where there is no two-letter code (vro Võro, lkt Lakota, nah Nahuatl).",
+  "transliteration": "Latin-script rendering for terms in Cyrillic, Arabic, Georgian, Japanese or Korean script. Empty for Latin-script terms.",
+  "meaning_en": "Short meaning in plain English, in a bathing context.",
+  "category": "One of place, room, heat source, steam, tool, practice, person, headwear, cooling, expression, food and drink.",
+  "tradition": "The bathing tradition the term belongs to. Where possible it matches name in the Sauna Traditions of the World dataset, so the two can be joined.",
+  "notes": "Usage, variants, literal meaning, caveats. May be empty."
+ },
+ "count": 10,
+ "data": [
+  {
+   "term": "Aufguss",
+   "language": "German",
+   "language_code": "de",
+   "transliteration": null,
+   "meaning_en": "Session in which a sauna master pours water, often scented, on the stones and fans the hot air with a towel",
+   "category": "practice",
+   "tradition": "German Aufguss sauna",
+   "notes": "Literally 'infusion' or 'pouring on'."
+  },
+  {
+   "term": "Saunameister",
+   "language": "German",
+   "language_code": "de",
+   "transliteration": null,
+   "meaning_en": "Sauna master, the person who leads an Aufguss",
+   "category": "person",
+   "tradition": "German Aufguss sauna",
+   "notes": "Also Aufgussmeister."
+  },
+  {
+   "term": "Wedeln",
+   "language": "German",
+   "language_code": "de",
+   "transliteration": null,
+   "meaning_en": "Fanning the hot air toward the bathers with a towel during an Aufguss",
+   "category": "practice",
+   "tradition": "German Aufguss sauna",
+   "notes": "An everyday verb meaning 'to wave'."
+  },
+  {
+   "term": "Saunagang",
+   "language": "German",
+   "language_code": "de",
+   "transliteration": null,
+   "meaning_en": "One round in the sauna",
+   "category": "practice",
+   "tradition": "German Aufguss sauna",
+   "notes": null
+  },
+  {
+   "term": "Ruheraum",
+   "language": "German",
+   "language_code": "de",
+   "transliteration": null,
+   "meaning_en": "Rest room for lying down between rounds",
+   "category": "room",
+   "tradition": "German Aufguss sauna",
+   "notes": null
+  },
+  {
+   "term": "Tauchbecken",
+   "language": "German",
+   "language_code": "de",
+   "transliteration": null,
+   "meaning_en": "Cold plunge pool for cooling off after a sauna round",
+   "category": "cooling",
+   "tradition": "German Aufguss sauna",
+   "notes": null
+  },
+  {
+   "term": "Dampfbad",
+   "language": "German",
+   "language_code": "de",
+   "transliteration": null,
+   "meaning_en": "Steam bath",
+   "category": "place",
+   "tradition": "Steam room",
+   "notes": null
+  },
+  {
+   "term": "Biosauna",
+   "language": "German",
+   "language_code": "de",
+   "transliteration": null,
+   "meaning_en": "Soft sauna: lower temperature and higher humidity than a Finnish sauna",
+   "category": "place",
+   "tradition": "Bio sauna (soft sauna)",
+   "notes": "Sanarium is a manufacturer's trade name for the same kind of room."
+  },
+  {
+   "term": "Wenik",
+   "language": "German",
+   "language_code": "de",
+   "transliteration": null,
+   "meaning_en": "Bundle of birch twigs used to whisk the body, borrowed from Russian веник",
+   "category": "tool",
+   "tradition": "German Aufguss sauna",
+   "notes": null
+  },
+  {
+   "term": "Saunahut",
+   "language": "German",
+   "language_code": "de",
+   "transliteration": null,
+   "meaning_en": "Sauna hat",
+   "category": "headwear",
+   "tradition": "German Aufguss sauna",
+   "notes": "Usually wool felt, worn dry. Also Saunamütze."
+  }
+ ]
+}

@@ -1,0 +1,144 @@
+{
+ "api": "Sauna Open Data API",
+ "api_version": "1.0.0",
+ "endpoint": "/v1/glossary/ko.json",
+ "url": "https://divelux.github.io/sauna-api/v1/glossary/ko.json",
+ "documentation": "https://divelux.github.io/sauna-api/",
+ "dataset": {
+  "name": "Sauna Glossary",
+  "version": "1.0",
+  "released": "2026-11-20",
+  "description": "A multilingual glossary of sauna and bathhouse terms with English meanings, transliterations and the bathing tradition each term belongs to. Compiled and checked by hand; not a complete dictionary.",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "\"Sauna Glossary\" by DIVELUX, CC BY 4.0, https://diveluxsaunahat.com/pages/sauna-tools",
+  "source": "https://github.com/divelux/sauna-glossary"
+ },
+ "language": {
+  "code": "ko",
+  "name": "Korean"
+ },
+ "fields": {
+  "term": "The word as written in its own language and script. Unique together with language.",
+  "language": "English name of the language.",
+  "language_code": "ISO 639-1 code; ISO 639-3 where there is no two-letter code (vro Võro, lkt Lakota, nah Nahuatl).",
+  "transliteration": "Latin-script rendering for terms in Cyrillic, Arabic, Georgian, Japanese or Korean script. Empty for Latin-script terms.",
+  "meaning_en": "Short meaning in plain English, in a bathing context.",
+  "category": "One of place, room, heat source, steam, tool, practice, person, headwear, cooling, expression, food and drink.",
+  "tradition": "The bathing tradition the term belongs to. Where possible it matches name in the Sauna Traditions of the World dataset, so the two can be joined.",
+  "notes": "Usage, variants, literal meaning, caveats. May be empty."
+ },
+ "count": 11,
+ "data": [
+  {
+   "term": "찜질방",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "jjimjilbang",
+   "meaning_en": "Large bathhouse with heated rooms, baths and a shared lounge",
+   "category": "place",
+   "tradition": "Korean jjimjilbang",
+   "notes": null
+  },
+  {
+   "term": "한증막",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "hanjeungmak",
+   "meaning_en": "Traditional dome-shaped kiln sauna",
+   "category": "place",
+   "tradition": "Korean hanjeungmak",
+   "notes": null
+  },
+  {
+   "term": "불가마",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "bulgama",
+   "meaning_en": "'Fire kiln': a very hot kiln room in a jjimjilbang",
+   "category": "room",
+   "tradition": "Korean jjimjilbang",
+   "notes": null
+  },
+  {
+   "term": "목욕탕",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "mogyoktang",
+   "meaning_en": "Public bathhouse",
+   "category": "place",
+   "tradition": "Korean jjimjilbang",
+   "notes": null
+  },
+  {
+   "term": "냉탕",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "naengtang",
+   "meaning_en": "Cold pool",
+   "category": "cooling",
+   "tradition": "Korean jjimjilbang",
+   "notes": null
+  },
+  {
+   "term": "세신",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "sesin",
+   "meaning_en": "Full-body scrub given by an attendant",
+   "category": "practice",
+   "tradition": "Korean jjimjilbang",
+   "notes": "Often romanized seshin."
+  },
+  {
+   "term": "때밀이",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "ttaemiri",
+   "meaning_en": "Bathhouse worker who scrubs the dirt off bathers",
+   "category": "person",
+   "tradition": "Korean jjimjilbang",
+   "notes": "Also called 세신사 (sesinsa)."
+  },
+  {
+   "term": "이태리타월",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "itaeri tawol",
+   "meaning_en": "'Italy towel': the coarse cloth used for scrubbing the skin",
+   "category": "tool",
+   "tradition": "Korean jjimjilbang",
+   "notes": "The name comes from a brand. Also written 이태리 타올."
+  },
+  {
+   "term": "양머리",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "yangmeori",
+   "meaning_en": "'Sheep head': a towel folded with a roll over each ear",
+   "category": "headwear",
+   "tradition": "Korean jjimjilbang",
+   "notes": "A playful custom, not a heat hat."
+  },
+  {
+   "term": "식혜",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "sikhye",
+   "meaning_en": "Sweet rice drink served cold",
+   "category": "food and drink",
+   "tradition": "Korean jjimjilbang",
+   "notes": null
+  },
+  {
+   "term": "맥반석 계란",
+   "language": "Korean",
+   "language_code": "ko",
+   "transliteration": "maekbanseok gyeran",
+   "meaning_en": "Eggs baked on hot stones, a jjimjilbang snack",
+   "category": "food and drink",
+   "tradition": "Korean jjimjilbang",
+   "notes": null
+  }
+ ]
+}

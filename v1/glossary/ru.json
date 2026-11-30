@@ -1,0 +1,194 @@
+{
+ "api": "Sauna Open Data API",
+ "api_version": "1.0.0",
+ "endpoint": "/v1/glossary/ru.json",
+ "url": "https://divelux.github.io/sauna-api/v1/glossary/ru.json",
+ "documentation": "https://divelux.github.io/sauna-api/",
+ "dataset": {
+  "name": "Sauna Glossary",
+  "version": "1.0",
+  "released": "2026-11-20",
+  "description": "A multilingual glossary of sauna and bathhouse terms with English meanings, transliterations and the bathing tradition each term belongs to. Compiled and checked by hand; not a complete dictionary.",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "\"Sauna Glossary\" by DIVELUX, CC BY 4.0, https://diveluxsaunahat.com/pages/sauna-tools",
+  "source": "https://github.com/divelux/sauna-glossary"
+ },
+ "language": {
+  "code": "ru",
+  "name": "Russian"
+ },
+ "fields": {
+  "term": "The word as written in its own language and script. Unique together with language.",
+  "language": "English name of the language.",
+  "language_code": "ISO 639-1 code; ISO 639-3 where there is no two-letter code (vro Võro, lkt Lakota, nah Nahuatl).",
+  "transliteration": "Latin-script rendering for terms in Cyrillic, Arabic, Georgian, Japanese or Korean script. Empty for Latin-script terms.",
+  "meaning_en": "Short meaning in plain English, in a bathing context.",
+  "category": "One of place, room, heat source, steam, tool, practice, person, headwear, cooling, expression, food and drink.",
+  "tradition": "The bathing tradition the term belongs to. Where possible it matches name in the Sauna Traditions of the World dataset, so the two can be joined.",
+  "notes": "Usage, variants, literal meaning, caveats. May be empty."
+ },
+ "count": 16,
+ "data": [
+  {
+   "term": "баня",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "banya",
+   "meaning_en": "Russian steam bath",
+   "category": "place",
+   "tradition": "Russian banya",
+   "notes": null
+  },
+  {
+   "term": "баня по-чёрному",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "banya po-chyornomu",
+   "meaning_en": "'Black' banya: smoke-heated, with no chimney",
+   "category": "place",
+   "tradition": "Russian black banya",
+   "notes": null
+  },
+  {
+   "term": "баня по-белому",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "banya po-belomu",
+   "meaning_en": "'White' banya: the stove has a chimney, so the room stays free of smoke",
+   "category": "place",
+   "tradition": "Russian banya",
+   "notes": null
+  },
+  {
+   "term": "парилка",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "parilka",
+   "meaning_en": "The steam room of a banya",
+   "category": "room",
+   "tradition": "Russian banya",
+   "notes": "Also парная (parnaya)."
+  },
+  {
+   "term": "парная",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "parnaya",
+   "meaning_en": "The steam room of a banya",
+   "category": "room",
+   "tradition": "Russian banya",
+   "notes": "Also парилка (parilka)."
+  },
+  {
+   "term": "предбанник",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "predbannik",
+   "meaning_en": "The anteroom of a banya, for undressing, resting and tea",
+   "category": "room",
+   "tradition": "Russian banya",
+   "notes": null
+  },
+  {
+   "term": "каменка",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "kamenka",
+   "meaning_en": "The banya stove with its stones",
+   "category": "heat source",
+   "tradition": "Russian banya",
+   "notes": "From камень, 'stone'."
+  },
+  {
+   "term": "полок",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "polok",
+   "meaning_en": "The wide raised bench in the steam room, where bathers steam",
+   "category": "room",
+   "tradition": "Russian banya",
+   "notes": null
+  },
+  {
+   "term": "пар",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "par",
+   "meaning_en": "Steam",
+   "category": "steam",
+   "tradition": "Russian banya",
+   "notes": null
+  },
+  {
+   "term": "веник",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "venik",
+   "meaning_en": "Bundle of leafy twigs (birch, oak, eucalyptus) used to fan and whisk the skin",
+   "category": "tool",
+   "tradition": "Russian banya",
+   "notes": null
+  },
+  {
+   "term": "парение",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "parenie",
+   "meaning_en": "Steaming and whisking with a venik",
+   "category": "practice",
+   "tradition": "Russian banya",
+   "notes": null
+  },
+  {
+   "term": "парильщик",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "parilshchik",
+   "meaning_en": "The person who steams and whisks bathers",
+   "category": "person",
+   "tradition": "Russian banya",
+   "notes": null
+  },
+  {
+   "term": "банщик",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "banshchik",
+   "meaning_en": "Bathhouse attendant",
+   "category": "person",
+   "tradition": "Russian banya",
+   "notes": null
+  },
+  {
+   "term": "шайка",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "shaika",
+   "meaning_en": "Small wooden tub or tin basin with handles, for washing in a banya",
+   "category": "tool",
+   "tradition": "Russian banya",
+   "notes": null
+  },
+  {
+   "term": "банная шапка",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "bannaya shapka",
+   "meaning_en": "Banya hat",
+   "category": "headwear",
+   "tradition": "Russian banya",
+   "notes": "Usually wool felt, worn dry. Also шапка для бани (shapka dlya bani)."
+  },
+  {
+   "term": "С лёгким паром!",
+   "language": "Russian",
+   "language_code": "ru",
+   "transliteration": "S lyogkim parom!",
+   "meaning_en": "Friendly greeting to someone who has just come out of the banya",
+   "category": "expression",
+   "tradition": "Russian banya",
+   "notes": "Literally 'with light steam'. Also said after a bath or shower."
+  }
+ ]
+}
